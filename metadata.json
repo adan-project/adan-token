@@ -1,7 +1,7 @@
- "name": "ADAN",
- "symbol": "ADAN",
- "description": "ADAN token for Solana Devnet test project.",
- "image": "https://github.com/adan-project/adan-token/blob/main/ADAN%20Golden%20Mountain%20Emblem.png?raw=true"
- } ```
-
-::chatgpt-content-reference{index="1" source_message_id="28ee756f-8959-55f7-a262-c8c23381dbe7"}
+{
+  "name": "ADAN",
+  "symbol": "ADAN",
+  "description": "ADAN token for Solana Devnet test project.",
+  "image": "https://raw.githubusercontent.com/adan-project/adan-token/main/ADAN%20Golden%20Mountain%20Emblem.png",
+  "attributes": []
+}
